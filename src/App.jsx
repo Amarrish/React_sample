@@ -1,16 +1,13 @@
 import './App.css'
 import Buttons from './components/Buttons'
 import UserCardContainer from './components/UserCardContainer'
+import Checkout from './features/checkout/Checkout'
 
 function App() {
   
   return (
     <>
-  <UserCardContainer/>
-  <br />
-
-  <Buttons label="Save" variant="primary"/>
-  <Buttons label="Delete" variant="danger"/>
+  <Checkout/>
     </>
   )
 }
